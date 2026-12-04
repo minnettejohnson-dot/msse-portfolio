@@ -46,13 +46,16 @@ layout: default
       <aside class="record-toc" aria-label="Document contents">
         <p class="record-toc-title">IN THIS RECORD</p>
         <nav>
+          {% unless page.course_view == "msse610" %}
           <a href="#context">Context</a>
           <a href="#options">Options Considered</a>
           <a href="#decision">Decision</a>
           <a href="#reasoning">Reasoning</a>
           <a href="#consequences">Consequences</a>
-          <a href="#evidence">Evidence and Traceability</a>
-          {% if content contains 'id="msse610"' %}
+          <a href="#evidence-and-traceability">Evidence and Traceability</a>
+          <a href="#supporting-documents-and-evidence">Supporting Documents</a>
+          {% endunless %}
+          {% if page.course_view == "msse610" or content contains 'id="msse610"' %}
             <a href="#msse610"><strong>MSSE 610 · Extension</strong></a>
             <a href="#msse610-context">610 Context</a>
             <a href="#msse610-options">610 Options</a>
@@ -60,7 +63,9 @@ layout: default
             <a href="#msse610-reasoning">610 Reasoning</a>
             <a href="#msse610-consequences">610 Consequences</a>
             <a href="#msse610-evidence">610 Evidence</a>
+            <a href="#msse610-documents">610 Supporting Documents</a>
           {% endif %}
+          <a href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}">Complete Decision Record ↗</a>
         </nav>
       </aside>
 
@@ -69,7 +74,9 @@ layout: default
 
         <div class="document-endnote">
           <p>
-            {% if content contains 'id="msse610"' %}
+            {% if page.course_view == "msse610" %}
+              This is the dedicated MSSE 610 view of my continuous portfolio decision record. It documents the requirements decision I drove in Week 2 and how that decision relates to my earlier interface design work.
+            {% elsif content contains 'id="msse610"' %}
               This record follows my Golden Bike Shop decisions across MSSE 601
               and MSSE 610, from inventory interface design to requirements
               analysis. It preserves the original decision and documents how
@@ -82,6 +89,7 @@ layout: default
             {% endif %}
           </p>
 
+          <p><a href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}">View Complete Portfolio Decision Record &rarr;</a></p>
           <a href="{{ '/' | relative_url }}#portfolio">
             Return to portfolio &uarr;
           </a>

@@ -63,7 +63,7 @@ permalink: /
     </p>
   </div>
   <a class="record-link"
-     href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}">
+     href="{{ '/msse601/inventory-interface/' | relative_url }}">
     Read the record ↗
   </a>
 </article>
@@ -82,11 +82,12 @@ permalink: /
         </p>
       </div>
       <a class="record-link"
-         href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}#msse610">
-        Read the extension ↗
+         href="{{ '/msse610/bicycle-rentability/' | relative_url }}">
+        Read the record ↗
       </a>
     </article>
 
+    <p class="coming-note"><a href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}">View the complete MSSE 601 and MSSE 610 decision record ↗</a></p>
     <p class="coming-note">This collection will grow as I move through the programme. I’ll add new records when there is a decision or lesson worth revisiting.</p>
   </div>
 </section>

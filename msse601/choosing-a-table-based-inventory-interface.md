@@ -128,3 +128,26 @@ The Week 7 request for half the budget and delivery four weeks earlier makes the
 - **Subsequent development:** Week 5, Revised Specification, Sections 2–4.
 - **Owner evidence:** A1, A3 and A4 (October 28, 2026); A9 and A10 (October 31, 2026); Week 7 change request.
 - **AI-use disclosure:** ChatGPT helped extract and classify candidate requirements during Week 2; source checking retained supported needs and rejected unsupported battery-display prioritization. ChatGPT also assisted with drafting this portfolio extension for my review.
+
+## Supporting Documents and Evidence {#msse610-documents}
+
+The following public project documents support this decision and show how the Golden Bike Shop requirements package developed throughout MSSE 610. The Week 2 documents are the primary evidence for this individual decision. Team deliverables remain credited to NCM Innovators; the portfolio decision itself is individual work.
+
+### Primary evidence — Week 2
+
+- [Week 2 Elicitation Plan and Findings – Full Deliverable (PDF)]({{ '/msse610/week-02/Week2_Elicitation.pdf' | relative_url }})
+- [Week 2 Team Records – Decision Record, AI Use and Named Ownership (PDF)]({{ '/msse610/week-02/Week2_Team_Records.pdf' | relative_url }})
+
+### Supporting project development
+
+- [Week 1 Audit and Baseline – Public Deliverable (PDF)]({{ '/msse610/week-01/Week1_Audit_Baseline_PUBLIC.pdf' | relative_url }})
+- [Week 1 Team Records (PDF)]({{ '/msse610/week-01/Week1_Team_Records.pdf' | relative_url }})
+- [Week 3 Use-Case Model and Conflicts (PDF)]({{ '/msse610/week-03/Week3_Use_Cases.pdf' | relative_url }})
+- [Week 3 Team Records (PDF)]({{ '/msse610/week-03/Week3_Team_Records.pdf' | relative_url }})
+- [Week 4 Stories, Comparison and Process Choice (PDF)]({{ '/msse610/week-04/NCM_Innovators%20_MSSE610_Week4_Stories.docx%20%281%29.pdf' | relative_url }})
+- [Week 4 Team Records (PDF)]({{ '/msse610/week-04/NCM_Innovators_MSSE610_Week4_UseRecords.docx%20%281%29.pdf' | relative_url }})
+- [Week 5 Revised Specification (PDF)]({{ '/msse610/week-05/MSSE610_Week5_Revised_Specification%20%281%29.pdf' | relative_url }})
+- [Week 5 Team Records (PDF)]({{ '/msse610/week-05/MSSE610_Week5_Team_Records.pdf' | relative_url }})
+
+*The individual reflection is cited above, but is not published because it was intended for the instructor only. The portfolio links to the project documents currently published in this repository.*
+
