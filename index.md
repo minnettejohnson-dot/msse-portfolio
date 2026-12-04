@@ -87,6 +87,14 @@ permalink: /
       </a>
     </article>
 
+    <div class="coursework-home-callout">
+      <div>
+        <p class="section-label">MSSE 610 · Project archive</p>
+        <h3>Explore the Golden Bike Shop coursework.</h3>
+        <p>Weekly project documents, technical contributions and requirements decisions in one place.</p>
+      </div>
+      <a class="primary-link" href="{{ '/msse610/' | relative_url }}">Browse coursework &rarr;</a>
+    </div>
     <p class="coming-note"><a href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}">View the complete MSSE 601 and MSSE 610 decision record ↗</a></p>
     <p class="coming-note">This collection will grow as I move through the programme. I’ll add new records when there is a decision or lesson worth revisiting.</p>
   </div>

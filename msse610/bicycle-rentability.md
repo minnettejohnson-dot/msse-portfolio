@@ -75,3 +75,6 @@ The following documents provide supporting evidence for this individual requirem
 - [Week 5 Revised Specification (PDF)]({{ '/msse610/week-05/MSSE610_Week5_Revised_Specification%20%281%29.pdf' | relative_url }})
 - [Week 5 Team Records (PDF)]({{ '/msse610/week-05/MSSE610_Week5_Team_Records.pdf' | relative_url }})
 
+- [Week 6 Inspection and Trace – Individual Technical Contribution]({{ '/msse610/week-06/' | relative_url }})
+
+[Browse the MSSE 610 coursework archive]({{ '/msse610/' | relative_url }}).

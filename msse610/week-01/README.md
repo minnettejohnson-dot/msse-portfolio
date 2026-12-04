@@ -1,13 +1,19 @@
-# Week 1 – Onboarding, Audit and Baseline
+# Week 1 — Audit and Baseline
 
-**Course:** MSSE 610 – Software Requirements and Processes
+**Course:** MSSE 610 – Software Requirements and Processes  
+**Project:** Golden Bike Shop  
+**Team:** NCM Innovators  
+**Package:** v1.0
 
-**Project:** Golden Bike Shop
+## Overview
 
-**Team:** NCM Innovators
+Review of the inherited design, requirements audit and proposed revision scope.
 
-**Package Version:** v1.0 (baseline)
+## Documents
 
-This folder documents the initial project baseline, requirements audit, revision proposal, and team coordination records for Week 1.
+| Document | Format |
+| --- | --- |
+| [Audit and Baseline](Week1_Audit_Baseline_PUBLIC.pdf) | PDF |
+| [Team Records](Week1_Team_Records.pdf) | PDF |
 
-The work establishes the starting point for the requirements improvements developed in subsequent weeks.
+[MSSE 610 coursework](../) · [Next week](../week-02/) · [Portfolio](https://minnettejohnson-dot.github.io/msse-portfolio/msse610/)
