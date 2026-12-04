@@ -131,7 +131,7 @@ The Week 7 request for half the budget and delivery four weeks earlier makes the
 
 ## Supporting Documents and Evidence {#msse610-documents}
 
-The following public project documents support this decision and show how the Golden Bike Shop requirements package developed throughout MSSE 610. The Week 2 documents are the primary evidence for this individual decision. Team deliverables remain credited to NCM Innovators; the portfolio decision itself is individual work.
+The following documents provide supporting evidence for this individual requirements decision and the development of the Golden Bike Shop system by NCM Innovators.
 
 ### Primary evidence — Week 2
 
@@ -140,7 +140,7 @@ The following public project documents support this decision and show how the Go
 
 ### Supporting project development
 
-- [Week 1 Audit and Baseline – Public Deliverable (PDF)]({{ '/msse610/week-01/Week1_Audit_Baseline_PUBLIC.pdf' | relative_url }})
+- [Week 1 Audit and Baseline – Full Deliverable (PDF)]({{ '/msse610/week-01/Week1_Audit_Baseline_PUBLIC.pdf' | relative_url }})
 - [Week 1 Team Records (PDF)]({{ '/msse610/week-01/Week1_Team_Records.pdf' | relative_url }})
 - [Week 3 Use-Case Model and Conflicts (PDF)]({{ '/msse610/week-03/Week3_Use_Cases.pdf' | relative_url }})
 - [Week 3 Team Records (PDF)]({{ '/msse610/week-03/Week3_Team_Records.pdf' | relative_url }})
@@ -148,6 +148,4 @@ The following public project documents support this decision and show how the Go
 - [Week 4 Team Records (PDF)]({{ '/msse610/week-04/NCM_Innovators_MSSE610_Week4_UseRecords.docx%20%281%29.pdf' | relative_url }})
 - [Week 5 Revised Specification (PDF)]({{ '/msse610/week-05/MSSE610_Week5_Revised_Specification%20%281%29.pdf' | relative_url }})
 - [Week 5 Team Records (PDF)]({{ '/msse610/week-05/MSSE610_Week5_Team_Records.pdf' | relative_url }})
-
-*The individual reflection is cited above, but is not published because it was intended for the instructor only. The portfolio links to the project documents currently published in this repository.*
 

@@ -56,14 +56,14 @@ layout: default
           <a href="#supporting-documents-and-evidence">Supporting Documents</a>
           {% endunless %}
           {% if page.course_view == "msse610" or content contains 'id="msse610"' %}
-            <a href="#msse610"><strong>MSSE 610 · Extension</strong></a>
-            <a href="#msse610-context">610 Context</a>
-            <a href="#msse610-options">610 Options</a>
-            <a href="#msse610-decision">610 Decision</a>
-            <a href="#msse610-reasoning">610 Reasoning</a>
-            <a href="#msse610-consequences">610 Consequences</a>
-            <a href="#msse610-evidence">610 Evidence</a>
-            <a href="#msse610-documents">610 Supporting Documents</a>
+            <a href="#msse610"><strong>MSSE 610</strong></a>
+            <a href="#msse610-context">Context</a>
+            <a href="#msse610-options">Options Considered</a>
+            <a href="#msse610-decision">Decision</a>
+            <a href="#msse610-reasoning">Reasoning</a>
+            <a href="#msse610-consequences">Consequences</a>
+            <a href="#msse610-evidence">Evidence and Traceability</a>
+            <a href="#msse610-documents">Supporting Documents</a>
           {% endif %}
           <a href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}">Complete Decision Record ↗</a>
         </nav>
@@ -75,12 +75,11 @@ layout: default
         <div class="document-endnote">
           <p>
             {% if page.course_view == "msse610" %}
-              This is the dedicated MSSE 610 view of my continuous portfolio decision record. It documents the requirements decision I drove in Week 2 and how that decision relates to my earlier interface design work.
+              This record reflects my approach to requirements engineering: balancing accurate inventory information, operational reliability and changing business constraints.
             {% elsif content contains 'id="msse610"' %}
               This record follows my Golden Bike Shop decisions across MSSE 601
               and MSSE 610, from inventory interface design to requirements
-              analysis. It preserves the original decision and documents how
-              later evidence and changing constraints shaped my thinking.
+              analysis. Together, these decisions show how interface design and requirements engineering support reliable day-to-day operations.
             {% else %}
             This record documents an individual design decision made as part
             of the MSSE 601 Golden Bike Shop System project. It explains the
