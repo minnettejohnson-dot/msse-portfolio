@@ -52,6 +52,15 @@ layout: default
           <a href="#reasoning">Reasoning</a>
           <a href="#consequences">Consequences</a>
           <a href="#evidence">Evidence and Traceability</a>
+          {% if content contains 'id="msse610"' %}
+            <a href="#msse610"><strong>MSSE 610 · Extension</strong></a>
+            <a href="#msse610-context">610 Context</a>
+            <a href="#msse610-options">610 Options</a>
+            <a href="#msse610-decision">610 Decision</a>
+            <a href="#msse610-reasoning">610 Reasoning</a>
+            <a href="#msse610-consequences">610 Consequences</a>
+            <a href="#msse610-evidence">610 Evidence</a>
+          {% endif %}
         </nav>
       </aside>
 
@@ -60,10 +69,17 @@ layout: default
 
         <div class="document-endnote">
           <p>
+            {% if content contains 'id="msse610"' %}
+              This record follows my Golden Bike Shop decisions across MSSE 601
+              and MSSE 610, from inventory interface design to requirements
+              analysis. It preserves the original decision and documents how
+              later evidence and changing constraints shaped my thinking.
+            {% else %}
             This record documents an individual design decision made as part
             of the MSSE 601 Golden Bike Shop System project. It explains the
             reasoning behind the selected approach and the trade-offs that
             may need to be revisited as the system develops.
+            {% endif %}
           </p>
 
           <a href="{{ '/' | relative_url }}#portfolio">

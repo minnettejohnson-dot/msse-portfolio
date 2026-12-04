@@ -68,6 +68,25 @@ permalink: /
   </a>
 </article>
 
+    <article class="record">
+      <div class="record-number" aria-hidden="true">02</div>
+      <div>
+        <div class="record-meta">MSSE-610 · Software Requirements and Processes · Week 2</div>
+        <h3>Defining Bicycle Rentability Through Eligibility Rules</h3>
+        <p>
+          Extending my MSSE 601 decision record, I examine how independent
+          eligibility rules can make bicycle availability more reliable across
+          the four Golden Bike Shop locations. The record documents the options,
+          owner evidence, verification trade-offs, and the impact of the Week 7
+          budget and schedule changes.
+        </p>
+      </div>
+      <a class="record-link"
+         href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}#msse610">
+        Read the extension ↗
+      </a>
+    </article>
+
     <p class="coming-note">This collection will grow as I move through the programme. I’ll add new records when there is a decision or lesson worth revisiting.</p>
   </div>
 </section>
