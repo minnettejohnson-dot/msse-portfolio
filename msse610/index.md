@@ -68,10 +68,10 @@ permalink: /msse610/
         <div class="coursework-links"><a href="{{ '/msse610/week-06/' | relative_url }}">Read technical contribution &nearr;</a></div>
       </article>
       <article class="coursework-card">
-        <p class="coursework-meta">WEEK 07 · INDIVIDUAL DECISION RECORD</p>
+        <p class="coursework-meta">WEEK 07 · V1.6</p>
         <h2>Managing Change</h2>
-        <p>The impact of revised budget and schedule constraints on an earlier requirements decision.</p>
-        <div class="coursework-links"><a href="{{ '/msse610/bicycle-rentability/' | relative_url }}">Read decision record &nearr;</a></div>
+        <p>Change impact analysis: revised release scope, dependency trace, retained controls, audit findings and the individual decision record.</p>
+        <div class="coursework-links"><a href="{{ '/msse610/week-07/change-impact-analysis/' | relative_url }}">Team change impact analysis &nearr;</a><a href="{{ '/msse610/bicycle-rentability/' | relative_url }}">Read decision record &nearr;</a></div>
       </article>
     </div>
     <div class="document-endnote">
