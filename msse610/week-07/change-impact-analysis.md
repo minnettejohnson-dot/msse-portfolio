@@ -14,7 +14,7 @@ permalink: /msse610/week-07/change-impact-analysis/
 | **Driver** | D1 – Improve staff search, filtering, bike availability, rental status and location across four Golden Bike Shop stores. |
 | **Package version** | v1.6 – proposed revision of v1.5; baseline confirmation pending |
 | **Submitted** | December 6, 2026 |
-| **AI use** | ChatGPT assisted with reconciliation, editing and formatting; instructor permission reported by Minnette Johnson. |
+| **AI use** | ChatGPT assisted with consistency review, editing and formatting. See the accompanying Team Records for individual AI-use disclosures. |
 
 # 1. Purpose
 
