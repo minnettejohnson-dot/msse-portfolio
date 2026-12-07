@@ -182,7 +182,7 @@ The Week 1 §6 revision proposal is reconciled below with Week 5 §8 and Week 6 
 | A-02 | Partly addressed; remaining work → Week 8 | Week 6 §7 leaves owner acceptance of UC-03 extension 1b (lost/stolen bikes) unrecorded. Confirm Missing handling, map FR-16/18/19 and availability dependencies, and test exclusion/recovery. Preserve approved waitlist/upgrade and fail-safe rules (W6-C03/C04, M01/C01/M03); telemetry location alone does not close the exception policy. |
 | A-03 | Open; remaining work → Week 8 | Week 5 §8/Week 6 §7: narrow-screen/WCAG requirements and device tests remain missing. MSSE601 §3.4 provides guidance, not completed verification. Define the requirement ID/criteria, confirm staff devices, and extend GB-USA-05 to D1 lookup/booking/returns, keyboard/focus, contrast, errors and narrow layouts. No closure evidence. |
 | A-04 | Open; remaining work → Week 8 | FR-16/17, Q01; Week 6 G-02, W6-P01/P02, §7: transit workflow/test still missing. Confirm On Van visibility, arrival tolerance and unreceived-transfer handling. Design dispatch/receipt with destination/ETA; extend GB-INT-01 to both stores’ counts and next searches after commits, excluding transit stock and applying receipt blockers. Verification absent. |
-**Repository:** [Week 7 revised package](https://github.com/minnettejohnson-dot/msse-portfolio/blob/main/msse610/week-07/change-impact-analysis.md). The immutable commit link will be recorded following this revision.
+**Repository:** [Week 7 revised package](https://github.com/minnettejohnson-dot/msse-portfolio/blob/main/msse610/week-07/change-impact-analysis.md). [Commit containing the revised package](https://github.com/minnettejohnson-dot/msse-portfolio/commit/1c7e94f773c76191abe197187ab4054e02f589af).
 
 # References
 
