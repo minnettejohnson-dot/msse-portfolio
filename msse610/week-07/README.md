@@ -6,7 +6,7 @@
 ## Team change impact analysis
 
 - [Week 7 v1.6 change impact analysis](change-impact-analysis.md)
-- [Immutable package commit](https://github.com/minnettejohnson-dot/msse-portfolio/commit/1c7e94f773c76191abe197187ab4054e02f589af)
+- [Immutable package commit](https://github.com/minnettejohnson-dot/msse-portfolio/commit/36b53ae71c1a5ded0f18ebaffa6a5042dc744427)
 - [Published analysis](https://minnettejohnson-dot.github.io/msse-portfolio/msse610/week-07/change-impact-analysis/)
 
 ## Individual portfolio evidence
