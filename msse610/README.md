@@ -18,6 +18,8 @@
 | 6 | Inspection and Trace | [Individual technical contribution](week-06/index.md) |
 | 7 | Managing Change | [Individual portfolio decision record](bicycle-rentability.md) |
 
+| 8 | Measuring the Process and Proving v2.0 | [Review summary](../golden-bike-shop/v2.0-review.md) · [Handover](../golden-bike-shop/) |
+
 The weekly archive distinguishes team documents from individual work. Week 6 is represented by an individual technical summary, not the merged team submission.
 
 [Return to repository home](../)

@@ -73,6 +73,12 @@ permalink: /msse610/
         <p>Change impact analysis: revised release scope, dependency trace, retained controls, audit findings and the individual decision record.</p>
         <div class="coursework-links"><a href="{{ '/msse610/week-07/change-impact-analysis/' | relative_url }}">Team change impact analysis &nearr;</a><a href="{{ '/msse610/bicycle-rentability/' | relative_url }}">Read decision record &nearr;</a></div>
       </article>
+      <article class="coursework-card">
+        <p class="coursework-meta">WEEK 08 · V2.0 REVIEW</p>
+        <h2>Measuring the Process and Proving v2.0</h2>
+        <p>Acceptance criteria, requirements process evaluation, owner questions and handover. Review copy; final team package pending.</p>
+        <div class="coursework-links"><a href="{{ '/msse610/week-08/' | relative_url }}">Week 8 review &nearr;</a><a href="https://github.com/minnettejohnson-dot/msse-portfolio/tree/main/golden-bike-shop">Handover folder &nearr;</a></div>
+      </article>
     </div>
     <div class="document-endnote">
       <a href="{{ '/msse601/choosing-a-table-based-inventory-interface/' | relative_url }}">View the complete portfolio decision record &rarr;</a>
